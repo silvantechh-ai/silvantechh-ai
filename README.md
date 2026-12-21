@@ -53,6 +53,17 @@ A practical full-stack business project for a homemade food business.
 
 🌐 **Live Website:** https://www.ammahomepickles.in
 
+## 📸 Project Screenshots
+
+### Customer Website
+![Amma Home Foods Homepage](assets/amma-homepage.png)
+
+### Admin Dashboard
+![Amma Home Foods Admin Dashboard](assets/amma-admin-dashboard.png)
+
+### Order Management
+![Amma Home Foods Order Management](assets/amma-order-management.png)
+
 ## 🎓 Education
 
 **Diploma in Computer Science and Engineering (CSE)**
