@@ -4,59 +4,54 @@
 
 📍 Hyderabad, Telangana, India
 
-I'm a Computer Science and Engineering diploma student passionate about web development and building practical software applications.
-
-I enjoy learning new technologies, developing web applications, and solving real-world problems through technology.
+I'm a Computer Science and Engineering diploma student passionate about building practical web applications and learning full-stack development.
 
 ## 🚀 About Me
 
-- 🎓 Pursuing Diploma in Computer Science and Engineering.
+- 🎓 Diploma in Computer Science and Engineering.
 - 💻 Interested in Web Development and Full-Stack Development.
 - 🌱 Continuously learning frontend and backend technologies.
 - 🛠️ Practical project experience with Amma Home Foods.
-- 🎯 Looking for Junior Web Development / Full-Stack Internship opportunities.
+- 🎯 Interested in junior web development internship opportunities.
 
 ## 💻 Technical Skills
 
-**Frontend**
-- HTML
-- CSS
-- JavaScript
-- React
-
-**Backend**
-- Python
-- FastAPI
-
-**Database**
-- MongoDB
-
-**Tools**
-- Git
-- GitHub
-- Visual Studio Code
-
-**Additional Exposure**
-- REST API Integration
-- Frontend–Backend Integration
-- Website Deployment
+| Category | Technologies |
+|---|---|
+| Frontend | HTML, CSS, JavaScript, React |
+| Backend | Python, FastAPI |
+| Database | MongoDB |
+| Tools | Git, GitHub, VS Code |
+| Other | REST API Integration, Frontend–Backend Integration, Website Deployment |
 
 ## 🌟 Featured Project
 
 ### Amma Home Foods – Business Website & Android Application
 
-A practical business project involving the development and production preparation of a homemade food business website and Android application.
+A practical full-stack business project for a homemade food business.
 
-**Project Highlights**
-- Product catalogue and product management.
-- Customer ordering workflows.
-- Admin dashboard functionality.
-- Frontend and backend integration.
-- REST API configuration.
-- Database-related workflows.
-- Deployment and troubleshooting.
+**Customer Website**
+- Product catalogue and categories.
+- Customer ordering workflow.
+- Shopping cart and order-related features.
+- Responsive website interface.
 
-🌐 **Official Website:** https://www.ammahomepickles.in
+**Admin Dashboard**
+- Business overview dashboard.
+- Order and customer management.
+- Product catalogue management.
+- Delivery and payment management sections.
+- Database-connected dashboard information.
+
+**Technical Exposure**
+- React and JavaScript.
+- Python and FastAPI.
+- MongoDB.
+- REST API integration.
+- Frontend–backend integration.
+- Deployment configuration and troubleshooting.
+
+🌐 **Live Website:** https://www.ammahomepickles.in
 
 ## 🎓 Education
 
@@ -81,4 +76,4 @@ Ellenki College of Engineering & Technology Polytechnic
 
 ---
 
-⭐ *Learning, building, and improving every day.*
+⭐ Learning, building, and improving every day.
