@@ -1,4 +1,14 @@
-﻿ <div align="center">
+﻿ <!-- IPPA SILVAN CUSTOM PROFILE BANNER -->
+<div align="center">
+  <img src="assets/IPPA%20SILVAN%20Tech%20Banner.jpg"
+       width="100%"
+       alt="IPPA SILVAN - Full Stack Developer Banner" />
+</div>
+
+<br/>
+
+<!-- ANIMATED HEADER -->
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:7F1D1D,100:DC2626&height=210&section=header&text=IPPA%20SILVAN&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Computer%20Science%20%7C%20Full-Stack%20Development&descAlignY=58&descSize=16" width="100%" />
 </div>
 
